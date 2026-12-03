@@ -1,2 +1,18 @@
 # jonasholtagi-project
-My first project on GitHub
+
+Personal projects and experiments.
+
+## About
+
+I'm learning Python and JavaScript, and exploring open source.
+
+## Getting started
+
+```bash
+git clone https://github.com/jonasholtagi/jonasholtagi-project.git
+cd jonasholtagi-project
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
